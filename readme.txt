@@ -4,7 +4,7 @@ Tags: duplicate, clone, copy, posts, pages
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,9 +43,11 @@ No settings required. DupZap works out of the box.
 
 == Changelog ==
 
+= 1.0.1 - 2026.08.20 =
+* Confirmed compatibility with WordPress 7.1.
+
 = 1.0.0 =
 * Initial release with post, page, and CPT cloning support.
-* Confirmed compatibility with WordPress 7.1.
 
 == Upgrade Notice ==
 = 1.0.0 =

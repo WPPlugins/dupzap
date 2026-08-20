@@ -2,13 +2,13 @@
 /**
  * Plugin Name: DupZap
  * Description: A plugin that duplicates pages in an instant.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: grooveline
  * Author URI: https://inexio.jp
  * Text Domain: dupzap
  * Domain Path: /languages
  * Requires at least: 6.2
- * Tested up to: 6.8
+ * Tested up to: 7.1
  * Requires PHP: 7.4
  * License: GPL-2.0+
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'DUPZAP_VERSION', '1.0.0' );
+define( 'DUPZAP_VERSION', '1.0.1' );
 define( 'DUPZAP_PATH', plugin_dir_path( __FILE__ ) );
 define( 'DUPZAP_URL', plugin_dir_url( __FILE__ ) );
 
