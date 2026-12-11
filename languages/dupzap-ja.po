@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DupZap 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dupzap\n"
+"Last-Translator: TAKAHIRO <t.tanaka@inexio.jp>\n"
+"Language-Team: inexio <dev@inexio.jp>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-07-11T22:01:00+00:00\n"
+"PO-Revision-Date: 2025-07-12 08:42+0900\n"
+"Language: ja\n"
+"X-Generator: Poedit 3.6\n"
+"X-Domain: dupzap\n"
+
+#. Plugin Name of the plugin
+#: dupzap.php
+msgid "DupZap"
+msgstr "DupZap"
+
+#. Description of the plugin
+#: dupzap.php
+msgid "A plugin that duplicates pages in an instant."
+msgstr "あっという間にページを複製できるプラグイン。"
+
+#. Author URI of the plugin
+#: dupzap.php
+msgid "https://inexio.jp"
+msgstr "https://inexio.jp"
+
+#: includes/class-dupzap-admin.php:26
+msgid "Clone this item"
+msgstr "これを複製する"
+
+#: includes/class-dupzap-admin.php:26
+msgid "Clone"
+msgstr "複製"
+
+#: includes/class-dupzap-admin.php:37
+msgid "dupzap"
+msgstr "dupzap"
+
+#: includes/class-dupzap-admin.php:50
+#: includes/class-dupzap-admin.php:73
+msgid "Clone and Edit"
+msgstr "複製して編集"
+
+#: includes/class-dupzap-admin.php:99
+msgid "Post cloned successfully!"
+msgstr "複製が成功したよ！"
+
+#: includes/class-dupzap-core.php:110
+msgid "Post not found"
+msgstr "見つかりませんでした"
+
+#: includes/class-dupzap-core.php:118
+msgid "Copy"
+msgstr "コピー"
+
+#. Author of the plugin
+#: dupzap.php
+msgid "grooveline"
+msgstr "grooveline"
+
+#: includes/class-dupzap-admin.php:72
+msgid "Cloning…"
+msgstr "複製しています…"
+
+#: includes/class-dupzap-admin.php:74
+msgid "Failed to clone post."
+msgstr "複製に失敗しました。"
+
+#: includes/class-dupzap-core.php:114
+msgid "You are not allowed to clone this item."
+msgstr "この項目を複製する権限がありません。"
